@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Cassiano de Andrade | Etiquetas & Adesivos Personalizados</title>
+  <!-- Bootstrap 5 + Font Awesome + Google Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FDFCF9;
+      color: #1E1E24;
+      scroll-behavior: smooth;
+    }
+    h1, h2, h3, .navbar-brand, .logo-font {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+    }
+    /* Paleta vibrante e moderna - inspirada em criatividade */
+    :root {
+      --azul-profundo: #1A5F7A;
+      --laranja-energia: #F28C38;
+      --verde-destaque: #4B8B6E;
+      --cinza-claro: #F0EFEA;
+      --offwhite: #FEFCF7;
+      --shadow-sm: 0 8px 20px rgba(0,0,0,0.05);
+    }
+    .bg-custom-light {
+      background-color: var(--cinza-claro);
+    }
+    .btn-primary-custom {
+      background-color: var(--azul-profundo);
+      color: white;
+      border: none;
+      transition: all 0.3s ease;
+      border-radius: 40px;
+      padding: 10px 28px;
+      font-weight: 600;
+    }
+    .btn-primary-custom:hover {
+      background-color: #0e4a63;
+      transform: translateY(-2px);
+      color: white;
+    }
+    .btn-outline-custom {
+      border: 2px solid var(--azul-profundo);
+      background: transparent;
+      color: var(--azul-profundo);
+      border-radius: 40px;
+      padding: 10px 28px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .btn-outline-custom:hover {
+      background-color: var(--azul-profundo);
+      color: white;
+    }
+    .navbar {
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 2px 15px rgba(0,0,0,0.03);
+      padding: 1rem 0;
+    }
+    .hero-section {
+      background: linear-gradient(125deg, #FFF6ED 0%, #FEF2E6 100%);
+      border-bottom-left-radius: 3rem;
+      border-bottom-right-radius: 3rem;
+      margin-bottom: 2.5rem;
+    }
+    .card-produto {
+      border: none;
+      border-radius: 1.8rem;
+      overflow: hidden;
+      transition: all 0.25s ease;
+      background: white;
+      box-shadow: var(--shadow-sm);
+    }
+    .card-produto:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 30px -12px rgba(0,0,0,0.15);
+    }
+    .info-card {
+      background: white;
+      border-radius: 1.5rem;
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      height: 100%;
+      border: 1px solid #f0eae2;
+      transition: 0.2s;
+    }
+    .icon-lg {
+      font-size: 2.5rem;
+      color: var(--laranja-energia);
+      margin-bottom: 1rem;
+    }
+    .frase-destaque {
+      background: #FBF6F0;
+      border-left: 5px solid var(--laranja-energia);
+      padding: 1.2rem 1.8rem;
+      border-radius: 1rem;
+      font-weight: 500;
+    }
+    .section-title {
+      position: relative;
+      display: inline-block;
+      margin-bottom: 2rem;
+      font-weight: 800;
+    }
+    .section-title:after {
+      content: '';
+      position: absolute;
+      bottom: -12px;
+      left: 0;
+      width: 70px;
+      height: 3px;
+      background: var(--laranja-energia);
+      border-radius: 4px;
+    }
+    .badge-custom {
+      background-color: #E9E3DA;
+      color: var(--azul-profundo);
+      padding: 0.5rem 1.2rem;
+      border-radius: 30px;
+      font-weight: 600;
+    }
+    footer {
+      background: #1A2C33;
+      color: #DFE3DF;
+    }
+    footer a {
+      color: #F0B27A;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    footer a:hover {
+      color: #ffcd94;
+      text-decoration: underline;
+    }
+    .social-icons i {
+      font-size: 1.3rem;
+      margin-right: 1rem;
+      transition: 0.2s;
+      color: #F0B27A;
+    }
+    .social-icons i:hover {
+      transform: scale(1.1);
+      color: #ffbc7a;
+    }
+    @media (max-width: 768px) {
+      .hero-section {
+        border-bottom-left-radius: 1.8rem;
+        border-bottom-right-radius: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-3" href="#">
+        <i class="fas fa-tag me-2" style="color: var(--laranja-energia);"></i> Cassiano de Andrade
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-2">
+          <li class="nav-item"><a class="nav-link active fw-semibold" href="#home">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#etiquetas">Etiquetas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#adesivos">Adesivos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero-section pt-5 pb-5">
+    <div class="container py-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="badge-custom d-inline-block mb-3"><i class="fas fa-calendar-alt me-1"></i> Referência desde 2005</span>
+          <h1 class="display-4 fw-bold" style="line-height: 1.2;">Etiquetas e Adesivos <br> que <span style="color: var(--laranja-energia);">valorizam sua marca</span></h1>
+          <p class="lead mt-3 text-secondary">Cassiano de Andrade oferece soluções completas em etiquetas personalizadas, adesivos de alta resistência e rótulos criativos. Qualidade, design e durabilidade para seu negócio.</p>
+          <div class="mt-4 d-flex gap-3 flex-wrap">
+            <a href="#etiquetas" class="btn btn-primary-custom"><i class="fas fa-tags me-2"></i>Ver Etiquetas</a>
+            <a href="#adesivos" class="btn btn-outline-custom"><i class="fas fa-sticky-note me-2"></i>Ver Adesivos</a>
+          </div>
+          <div class="frase-destaque mt-5">
+            <i class="fas fa-quote-left me-2" style="color: var(--laranja-energia);"></i> "O primeiro contato com seu produto é através da etiqueta — faça dessa experiência algo memorável."
+          </div>
+        </div>
+        <div class="col-lg-6 text-center">
+          <img src="https://placehold.co/600x450/FEF2E6/F28C38?text=Etiquetas+e+Adesivos+Cassiano" alt="Etiquetas e Adesivos profissionais" class="img-fluid rounded-4 shadow-lg" style="max-height: 400px; width: 100%; object-fit: cover;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <!-- INFORMAÇÕES DA EMPRESA (cards CNPJ, endereço etc) -->
+    <div class="row g-4 my-5" id="sobre">
+      <div class="col-md-6 col-lg-3">
+        <div class="info-card text-center">
+          <i class="fas fa-user icon-lg"></i>
+          <h5 class="fw-bold">Razão Social</h5>
+          <p class="mb-0">Cassiano de Andrade</p>
+          <span class="text-muted small">Nome Fantasia: Cassiano de Andrade</span>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="info-card text-center">
+          <i class="fas fa-id-card icon-lg"></i>
+          <h5 class="fw-bold">CNPJ</h5>
+          <p class="mb-0">17.875.318/0001-19</p>
+          <span class="text-muted small">Situação Cadastral: ATIVA</span>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="info-card text-center">
+          <i class="fas fa-calendar-check icon-lg"></i>
+          <h5 class="fw-bold">Data Abertura</h5>
+          <p class="mb-0">03/11/2005</p>
+          <span class="text-muted small">+18 anos de expertise</span>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="info-card text-center">
+          <i class="fas fa-map-pin icon-lg"></i>
+          <h5 class="fw-bold">Endereço</h5>
+          <p class="mb-0 small">Rua Othao, 405 - Vila Leopoldina</p>
+          <span class="text-muted small">São Paulo - SP, 05313-020</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEÇÃO ETIQUETAS (produtos principais) -->
+    <section id="etiquetas" class="my-5 pt-4">
+      <div class="d-flex justify-content-between align-items-center flex-wrap">
+        <h2 class="section-title"><i class="fas fa-tag me-2" style="color: var(--laranja-energia);"></i>Etiquetas Personalizadas</h2>
+        <p class="text-muted">Qualidade e design para todos os segmentos</p>
+      </div>
+      <div class="row g-4 mt-2">
+        <div class="col-md-6 col-lg-4">
+          <div class="card-produto h-100">
+            <img src="https://placehold.co/600x400/F0EFEA/1A5F7A?text=Etiquetas+de+Roupa" class="card-img-top" alt="etiquetas de roupa" style="border-radius: 1.8rem 1.8rem 0 0;">
+            <div class="card-body p-4">
+              <div class="d-flex align-items-center gap-2 mb-2"><i class="fas fa-tshirt" style="color: var(--verde-destaque);"></i> <span class="text-uppercase small fw-bold">Têxtil</span></div>
+              <h5 class="fw-bold">Etiquetas para Moda</h5>
+              <p>Alta durabilidade, tecido premium e impressão nítida. Perfeitas para roupas, acessórios e lingerie. Totalmente customizáveis.</p>
+              <a href="#" class="btn btn-sm rounded-pill" style="background: var(--cinza-claro); color: var(--azul-profundo);"><i class="fas fa-arrow-right me-1"></i> Solicitar orçamento</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card-produto h-100">
+            <img src="https://placehold.co/600x400/F0EFEA/F28C38?text=Etiquetas+Para+Alimentos" class="card-img-top" alt="etiquetas alimentos">
+            <div class="card-body p-4">
+              <div class="d-flex align-items-center gap-2 mb-2"><i class="fas fa-apple-alt" style="color: var(--laranja-energia);"></i> <span class="text-uppercase small fw-bold">Alimentício</span></div>
+              <h5 class="fw-bold">Rótulos para Alimentos</h5>
+              <p>Resistentes à umidade e temperatura. Ideais para potes, embalagens, conservas e produtos artesanais com selo de qualidade.</p>
+              <a href="#" class="btn btn-sm rounded-pill" style="background: var(--cinza-claro); color: var(--azul-profundo);"><i class="fas fa-arrow-right me-1"></i> Ver modelos</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card-produto h-100">
+            <img src="https://placehold.co/600x400/F0EFEA/4B8B6E?text=Etiquetas+Brancas+Eco" class="card-img-top" alt="etiquetas ecológicas">
+            <div class="card-body p-4">
+              <div class="d-flex align-items-center gap-2 mb-2"><i class="fas fa-leaf" style="color: var(--verde-destaque);"></i> <span class="text-uppercase small fw-bold">Sustentável</span></div>
+              <h5 class="fw-bold">Etiquetas Ecológicas</h5>
+              <p>Papel reciclado, tintas à base de água e certificação FSC. Opção consciente para marcas que se importam com o planeta.</p>
+              <a href="#" class="btn btn-sm rounded-pill" style="background: var(--cinza-claro); color: var(--azul-profundo);"><i class="fas fa-arrow-right me-1"></i> Mais informações</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO ADESIVOS -->
+    <section id="adesivos" class="my-5 pt-4">
+      <div class="d-flex justify-content-between align-items-center flex-wrap">
+        <h2 class="section-title"><i class="fas fa-sticky-note me-2" style="color: var(--laranja-energia);"></i>Adesivos Especiais</h2>
+        <p class="text-muted">Criatividade e alta performance</p>
+      </div>
+      <div class="row g-4 mt-2">
+        <div class="col-md-6 col-lg-4">
+          <div class="card-produto h-100">
+            <img src="https://placehold.co/600x420/FFFFFF/1A5F7A?text=Adesivos+Vinil" class="card-img-top" alt="adesivos vinil">
+            <div class="card-body p-4">
+              <i class="fas fa-cut" style="font-size: 1.8rem; color: var(--azul-profundo);"></i>
+              <h5 class="fw-bold mt-2">Adesivos de Vinil</h5>
+              <p>Resistente à água e sol, ideal para veículos, vidros, paredes e embalagens. Corte sob medida e alta durabilidade externa.</p>
+              <div class="mt-2 small text-muted"><i class="fas fa-check-circle" style="color: var(--verde-destaque);"></i> Cores vivas e acabamento premium</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card-produto h-100">
+            <img src="https://placehold.co/600x420/FFFFFF/F28C38?text=Adesivos+Transparentes" class="card-img-top" alt="adesivos transparentes">
+            <div class="card-body p-4">
+              <i class="fas fa-eye" style="font-size: 1.8rem; color: var(--laranja-energia);"></i>
+              <h5 class="fw-bold mt-2">Adesivos Transparentes</h5>
+              <p>Efeito fantasia sobre qualquer superfície. Perfeito para vidros, frascos cosméticos e identidade visual sutil e moderna.</p>
+              <div class="mt-2 small text-muted"><i class="fas fa-star" style="color: var(--verde-destaque);"></i> impressão UV de alta resolução</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card-produto h-100">
+            <img src="https://placehold.co/600x420/FFFFFF/4B8B6E?text=Adesivos+3D" class="card-img-top" alt="adesivos 3D">
+            <div class="card-body p-4">
+              <i class="fas fa-cube" style="font-size: 1.8rem; color: var(--verde-destaque);"></i>
+              <h5 class="fw-bold mt-2">Adesivos 3D & Texturizados</h5>
+              <p>Efeito relevo e toque especial que encantam. Ideal para brindes, embalagens premium e produtos exclusivos.</p>
+              <div class="mt-2 small text-muted"><i class="fas fa-magic"></i> Verniz localizado e relevo seletivo</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FRASES, ÍCONES E DIFERENCIAIS -->
+    <div class="row g-4 my-5 py-3 align-items-center">
+      <div class="col-md-6">
+        <div class="info-card p-4 h-100">
+          <h3 class="fw-bold"><i class="fas fa-gem me-2" style="color: var(--laranja-energia);"></i>Por que escolher a Cassiano de Andrade?</h3>
+          <ul class="list-unstyled mt-3">
+            <li class="mb-2"><i class="fas fa-check-circle me-2" style="color: var(--verde-destaque);"></i> 18+ anos de experiência no mercado gráfico</li>
+            <li class="mb-2"><i class="fas fa-tachometer-alt me-2" style="color: var(--verde-destaque);"></i> Entrega rápida e pontual para todo Brasil</li>
+            <li class="mb-2"><i class="fas fa-palette me-2" style="color: var(--verde-destaque);"></i> Design gráfico incluso e personalização total</li>
+            <li class="mb-2"><i class="fas fa-hand-holding-heart me-2" style="color: var(--verde-destaque);"></i> Matérias-primas ecológicas e de alta performance</li>
+          </ul>
+          <div class="mt-3 p-3 bg-custom-light rounded-3">
+            <i class="fas fa-quote-left me-1" style="color: var(--laranja-energia);"></i> "Sua identidade visual merece etiquetas que falam por si."
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="frase-destaque p-4 bg-white shadow-sm">
+          <i class="fas fa-medal fa-2x mb-2" style="color: var(--laranja-energia);"></i>
+          <p class="fs-4 fw-medium">“Etiqueta bem feita é sinônimo de profissionalismo. Adesivo criativo é a alma do seu produto.”</p>
+          <p class="text-end mt-2 text-muted">— Cassiano de Andrade</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTATO + MAPA + INFORMAÇÕES COMPLETAS -->
+    <section id="contato" class="my-5 pt-4 pb-4">
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <div class="bg-white p-4 rounded-4 shadow-sm">
+            <h3 class="fw-bold mb-3"><i class="fas fa-address-card me-2" style="color: var(--laranja-energia);"></i>Fale com especialistas</h3>
+            <p><i class="fas fa-location-dot me-2" style="color: var(--azul-profundo);"></i> <strong>Rua Othao, 405 - Vila Leopoldina</strong><br>São Paulo - SP, 05313-020</p>
+            <p><i class="fas fa-phone-alt me-2" style="color: var(--azul-profundo);"></i> (11) 3562-4477 (WhatsApp corporativo)</p>
+            <p><i class="fas fa-envelope me-2" style="color: var(--azul-profundo);"></i> contato@cassianoadesivos.com.br</p>
+            <p><i class="fas fa-clock me-2" style="color: var(--azul-profundo);"></i> Segunda a Sexta: 8h30 - 18h | Sábado: 9h - 13h</p>
+            <hr>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-instagram fa-lg"></i></a>
+              <a href="#"><i class="fab fa-facebook fa-lg"></i></a>
+              <a href="#"><i class="fab fa-whatsapp fa-lg"></i></a>
+              <a href="#"><i class="fab fa-linkedin fa-lg"></i></a>
+            </div>
+            <div class="mt-3 small text-muted">
+              <i class="fas fa-check-circle text-success"></i> Situação Cadastral: ATIVA | CNPJ: 17.875.318/0001-19 | Aberta em 03/11/2005
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="bg-custom-light p-4 rounded-4 h-100">
+            <h4 class="fw-bold"><i class="fas fa-map-marked-alt me-2" style="color: var(--laranja-energia);"></i>Visite nossa unidade</h4>
+            <p>Na Vila Leopoldina, temos um centro de produção e showroom de amostras. Venha conhecer os materiais, texturas e tirar suas dúvidas presencialmente.</p>
+            <div class="ratio ratio-16x9 mt-3 rounded-3 overflow-hidden shadow-sm">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.0237023618947!2d-46.7264165!3d-23.5289568!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cef8c3a8f9c6c1%3A0x5f3c9f5c5f5c5f5c!2sVila%20Leopoldina%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1712345678901!5m2!1spt-BR!2sbr" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <p class="mt-3 mb-0"><i class="fas fa-subway me-1" style="color: var(--azul-profundo);"></i> Próximo à estação de trem Cidade Universitária / fácil acesso por ônibus.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="mt-5 pt-5 pb-4">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <h5 class="fw-bold"><i class="fas fa-tag me-2"></i> Cassiano de Andrade</h5>
+          <p class="small">Especialistas em etiquetas e adesivos personalizados com mais de 18 anos de tradição. Transforme sua marca com qualidade e criatividade.</p>
+          <p class="small mb-0">CNPJ: 17.875.318/0001-19 <br> Data de abertura: 03/11/2005</p>
+        </div>
+        <div class="col-md-4">
+          <h5 class="fw-bold">Navegação</h5>
+          <ul class="list-unstyled small">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#etiquetas">Etiquetas</a></li>
+            <li><a href="#adesivos">Adesivos</a></li>
+            <li><a href="#contato">Contato & Localização</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5 class="fw-bold">Newsletter criativa</h5>
+          <p class="small">Receba novidades, amostras grátis e dicas de design de etiquetas.</p>
+          <div class="input-group">
+            <input type="email" class="form-control form-control-sm bg-transparent text-white border-white" placeholder="Seu melhor e-mail">
+            <button class="btn btn-outline-light btn-sm">Inscrever</button>
+          </div>
+          <div class="mt-3">
+            <i class="fab fa-instagram me-3 fa-lg"></i>
+            <i class="fab fa-facebook me-3 fa-lg"></i>
+            <i class="fab fa-whatsapp me-3 fa-lg"></i>
+          </div>
+        </div>
+      </div>
+      <hr class="mt-4 opacity-25">
+      <div class="text-center small">
+        © 2025 Cassiano de Andrade - Etiquetas e Adesivos. Rua Othao, 405, Vila Leopoldina, São Paulo - SP, 05313-020. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
